@@ -138,6 +138,11 @@ section.band { padding-block: clamp(56px, 8vw, 104px); scroll-margin-top: 64px; 
 .app-body ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
 .app-body .btn { margin-top: 6px; }
 @media (max-width: 860px) { .app { grid-template-columns: 1fr; } }
+.app + .app { margin-top: clamp(24px, 4vw, 40px); }
+.app-face.game { background: #FFCF3F; }
+.app-face.game .status { background: #2B1B4A; }
+.game-shot { display: block; margin-top: 12px; border: 3px solid #2B1B4A; border-radius: 18px; overflow: hidden; box-shadow: 0 24px 44px -22px rgba(43,27,74,.6); }
+.game-shot img { display: block; width: 100%; height: auto; }
 /* Family Health Binder phone demo (recreated from the app's website) */
 .fhb-demo { justify-self: center; margin-top: 12px; }
 .fhb { --ios-bg: #f4f6fb; --ios-card: #fff; --ios-text: #16202e; --ios-muted: #6b7686; --ios-line: #e1e5ec; --ios-blue: #2b3f75;
@@ -369,7 +374,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
       <div class="band-head">
         <span class="label"><i class="sym b"></i>Products</span>
         <h2>Things I'm building now.</h2>
-        <p>Outside of a product team, I still can't stop building. These are apps I'm designing and making on my own, for everyday problems families run into.</p>
+        <p>Outside of a product team, I still can't stop building. These are apps and games I'm designing and making on my own, for everyday family life.</p>
       </div>
       <article class="app">
         <div class="app-face">
@@ -412,6 +417,27 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
             <li><b>Locked down:</b> records stay on the iPhone, encrypted and behind Face ID.</li>
           </ul>
           <a class="btn" href="familyhealthbinder/">Visit the app's website →</a>
+        </div>
+      </article>
+      <article class="app">
+        <div class="app-face game">
+          <img class="app-icon" src="images/products/wobbles-marble-race-icon.png" alt="Wobble's Marble Race icon: Wobble the wizard" width="72" height="72">
+          <span class="status">Play now · Web game</span>
+          <h3>Wobble's Marble Race</h3>
+          <p class="tag">An elimination-style marble race for kids to watch and cheer for.</p>
+          <a class="game-shot" href="wobbles-marble-race/" aria-label="Play Wobble's Marble Race"><img src="images/products/wobbles-marble-race.jpg" alt="A race in the Alphabet world: smiling letter marbles bounce down through pegs and over giant pencils" width="900" height="847" loading="lazy"></a>
+        </div>
+        <div class="app-body">
+          <h4 class="story-head">Made for my kids.</h4>
+          <p>My most recent project is a game for my boys. Wobble the wizard hosts a marble race: you pick a world, choose a favorite and cheer. At the end of each stage the last marbles to finish are out, until one winner is left.</p>
+          <span class="label">What it does</span>
+          <ul>
+            <li><b>Four worlds</b> to race in: Alphabet, Robot factory, Silly kingdom and Snacks, each with its own racers, courses and music.</li>
+            <li><b>Build your own racers</b> with a character builder, then race your own characters.</li>
+            <li><b>Name the racers</b> anything you like, so kids can race their family and friends.</li>
+            <li><b>Kid-safe:</b> no ads, accounts or tracking. Everything is saved only in the player's browser.</li>
+          </ul>
+          <a class="btn" href="wobbles-marble-race/">Play the game →</a>
         </div>
       </article>
     </div>
